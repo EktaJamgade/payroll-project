@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.Card {
+  height: 100vh;
+  position: center;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  padding: 40px;
+  padding-left: 90px;
+  text-align: center;
+  border-radius: 20px 20px 20px 20px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.header p {
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 80px;
+  box-sizing: border-box;
+}
+
+
+/* Form Card */
+.form-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px 0px 20px 0px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.form-card h2 {
+  margin-bottom: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-grid input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-grid button {
+  grid-column: span 2;
+  padding: 12px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form-grid button:hover {
+  background: #1e3c72;
+}
+
+/* Team */
+.team-title {
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+/* Employee Cards */
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.employee-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.avatar {
+  background: #2a5298;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.employee-info {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.employee-info h3 {
+  margin: 0;
+}
+
+.employee-info p {
+  margin: 3px 0;
+  color: #555;
+}
+
+.salary {
+  font-weight: bold;
+  color: green;
+}
